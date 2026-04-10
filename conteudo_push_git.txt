@@ -4,3 +4,6 @@ git remote add origin "link do github"
 git add .
 git commit -m "mensagem commit"
 git push origin main
+
+git push-u origin main / git push - u origin nome_branch
+envia o código para o github. 
